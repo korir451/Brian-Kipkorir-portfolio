@@ -1,0 +1,14 @@
+{
+  "messages": [
+    {
+      "id": "1780057641476-290c69ebac7d9",
+      "createdAt": "2026-05-29T12:27:21.476Z",
+      "name": "John Kamau",
+      "email": "john@example.com",
+      "subject": "Hello",
+      "message": "Hi Brian, I would like to discuss a project.",
+      "userAgent": null,
+      "ip": "::1"
+    }
+  ]
+}
